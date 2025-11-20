@@ -1,0 +1,5 @@
+{
+  "name": "TechHireHub",
+  "description": "A real-time job aggregation portal fetching listings from major platforms using AI to simulate scraping and normalization.",
+  "requestFramePermissions": []
+}
